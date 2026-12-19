@@ -16,6 +16,8 @@ pipeline {
         WT_HEADLESS      = '1'               // Chrome sans fenetre (Jenkins n'a pas d'ecran)
         PYTHONUTF8       = '1'
         PYTHONIOENCODING = 'utf-8'
+        PYTHONUNBUFFERED = '1'                   // sortie de pytest affichee en direct dans la console
+        PYTEST_ADDOPTS   = '-v --durations=10'   // une ligne par test + les 10 tests les plus lents
     }
 
     stages {
